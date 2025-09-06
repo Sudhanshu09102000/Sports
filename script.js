@@ -1063,7 +1063,7 @@ const questions = {
     image: ""
   },
   170: {
-    text: "How many gold medals did India win in the Paris Olympic Games 2024?",
+    text: "How many gold medals did India win in the Paris paralympic Games 2024?",
     options: ["6", "7", "9", "13"],
     correct: "2",
     image: ""
@@ -1462,7 +1462,7 @@ const explanations = {
   167: { text: "Breaking (Break-dancing), Surfing, Sport Climbing, and Skateboarding were introduced as new sports at Paris 2024.", image: "" },
   168: { text: "Gagan Narang served as the Chef de Mission for India at Paris 2024.", image: "" },
   169: { text: "Gagan Narang won the bronze medal in Men's 10 m Air Rifle Event at the 2012 London Olympics.", image: "" },
-  170: { text: "India won 7 gold medals at the Paris Olympic Games 2024.", image: "" }
+  170: { text: "India won 7 gold medals at the Paris paralympic Games 2024.", image: "" }
 
 
 
